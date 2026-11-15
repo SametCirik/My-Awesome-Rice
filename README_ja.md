@@ -2,22 +2,22 @@
 
 <p align="center">
   <a href="./README.md">
-    <img src="[https://cdnjs.cloudflare.com/ajax/libs/flag-icon-css/3.5.0/flags/4x3/gb.svg](https://cdnjs.cloudflare.com/ajax/libs/flag-icon-css/3.5.0/flags/4x3/gb.svg)" alt="English" width="40">
+    <img src="https://cdnjs.cloudflare.com/ajax/libs/flag-icon-css/3.5.0/flags/4x3/gb.svg" alt="English" width="40">
   </a>
   &nbsp;&nbsp;|&nbsp;&nbsp;
   <a href="./README_tr.md">
-    <img src="[https://cdnjs.cloudflare.com/ajax/libs/flag-icon-css/3.5.0/flags/4x3/tr.svg](https://cdnjs.cloudflare.com/ajax/libs/flag-icon-css/3.5.0/flags/4x3/tr.svg)" alt="Türkçe" width="40">
+    <img src="https://cdnjs.cloudflare.com/ajax/libs/flag-icon-css/3.5.0/flags/4x3/tr.svg" alt="Türkçe" width="40">
   </a>
   &nbsp;&nbsp;|&nbsp;&nbsp;
   <a href="./README_ja.md">
-    <img src="[https://cdnjs.cloudflare.com/ajax/libs/flag-icon-css/3.5.0/flags/4x3/jp.svg](https://cdnjs.cloudflare.com/ajax/libs/flag-icon-css/3.5.0/flags/4x3/jp.svg)" alt="日本語" width="40">
+    <img src="https://cdnjs.cloudflare.com/ajax/libs/flag-icon-css/3.5.0/flags/4x3/jp.svg" alt="日本語" width="40">
   </a>
 </p>
 
 <p align="center">
-  <img src="[https://img.shields.io/badge/OS-Arch%20Linux-1793D1?logo=arch-linux&logoColor=white](https://img.shields.io/badge/OS-Arch%20Linux-1793D1?logo=arch-linux&logoColor=white)" alt="Arch Linux">
-  <img src="[https://img.shields.io/badge/WM-AwesomeWM-535d6c?logo=lua&logoColor=white](https://img.shields.io/badge/WM-AwesomeWM-535d6c?logo=lua&logoColor=white)" alt="AwesomeWM">
-  <img src="[https://img.shields.io/badge/GUI-Java%20Swing-ED8B00?logo=openjdk&logoColor=white](https://img.shields.io/badge/GUI-Java%20Swing-ED8B00?logo=openjdk&logoColor=white)" alt="Java">
+  <img src="https://img.shields.io/badge/OS-Arch%20Linux-1793D1?logo=arch-linux&logoColor=white" alt="Arch Linux">
+  <img src="https://img.shields.io/badge/WM-AwesomeWM-535d6c?logo=lua&logoColor=white" alt="AwesomeWM">
+  <img src="https://img.shields.io/badge/GUI-Java%20Swing-ED8B00?logo=openjdk&logoColor=white" alt="Java">
 </p>
 
 ゼロから構築された、超低メモリ消費（約108 MB RSS / 約6.5 MB Luaヒープ）かつ高パフォーマンスな **AwesomeWM** 設定（Rice）リポジトリです。ダークインターフェース（`#111111`）、ネオンオレンジのアクセント（`#FF8800`）、そして **Courier Prime / Noto Sans JP** フォントを中心に設計され、美観を損なうことなくシステムリソース（RAM/CPU）を最大限に効率化します。
@@ -165,13 +165,13 @@ sudo sysctl --system
 本プロジェクトは **MIT License** の下で公開されています。詳細は `LICENCE` ファイルをご確認ください。
 
 <p align="center">
-  <img width="1920" height="1080" alt="Screenshot 1" src="[https://github.com/user-attachments/assets/d0500c7b-a700-48da-9af7-12c1be61f1d5](https://github.com/user-attachments/assets/d0500c7b-a700-48da-9af7-12c1be61f1d5)" />
+  <img width="1920" height="1080" alt="Screenshot 1" src="https://github.com/user-attachments/assets/d0500c7b-a700-48da-9af7-12c1be61f1d5" />
   <br>
-  <img width="1920" height="1080" alt="Screenshot 2" src="[https://github.com/user-attachments/assets/afd23489-85a3-467b-a1ef-ce62828bf441](https://github.com/user-attachments/assets/afd23489-85a3-467b-a1ef-ce62828bf441)" />
+  <img width="1920" height="1080" alt="Screenshot 2" src="https://github.com/user-attachments/assets/afd23489-85a3-467b-a1ef-ce62828bf441" />
   <br>
-  <img width="1920" height="1080" alt="Screenshot 3" src="[https://github.com/user-attachments/assets/81fa8476-a72d-41bc-a43a-00730ab34293](https://github.com/user-attachments/assets/81fa8476-a72d-41bc-a43a-00730ab34293)" />
+  <img width="1920" height="1080" alt="Screenshot 3" src="https://github.com/user-attachments/assets/81fa8476-a72d-41bc-a43a-00730ab34293" />
   <br>
-  <img width="1920" height="1080" alt="Screenshot 4" src="[https://github.com/user-attachments/assets/859f0faf-98ae-49ab-96bc-881ab32f8cdd](https://github.com/user-attachments/assets/859f0faf-98ae-49ab-96bc-881ab32f8cdd)" />
+  <img width="1920" height="1080" alt="Screenshot 4" src="https://github.com/user-attachments/assets/859f0faf-98ae-49ab-96bc-881ab32f8cdd" />
   <br>
-  <img width="1920" height="1080" alt="Screenshot 5" src="[https://github.com/user-attachments/assets/f12f3853-b382-4730-ba65-98a29d916c3d](https://github.com/user-attachments/assets/f12f3853-b382-4730-ba65-98a29d916c3d)" />
+  <img width="1920" height="1080" alt="Screenshot 5" src="https://github.com/user-attachments/assets/f12f3853-b382-4730-ba65-98a29d916c3d" />
 </p>
