@@ -1,0 +1,1105 @@
+{
+  "version": 1,
+  "description": "AwesomeWM keyboard shortcuts",
+  "shortcuts": [
+    {
+      "id": "client_9",
+      "scope": "client",
+      "mods": [
+        "Mod4",
+        "Control"
+      ],
+      "key": "m",
+      "action": "client_maximize_vertical",
+      "description": "(un)maximize vertically",
+      "group": "client"
+    },
+    {
+      "id": "client_4",
+      "scope": "client",
+      "mods": [
+        "Mod4",
+        "Control"
+      ],
+      "key": "Return",
+      "action": "client_master",
+      "description": "move to master",
+      "group": "client"
+    },
+    {
+      "id": "client_3",
+      "scope": "client",
+      "mods": [
+        "Mod4",
+        "Control"
+      ],
+      "key": "space",
+      "action": "client_floating",
+      "description": "toggle floating",
+      "group": "client"
+    },
+    {
+      "id": "client_1",
+      "scope": "client",
+      "mods": [
+        "Mod4"
+      ],
+      "key": "f",
+      "action": "client_fullscreen",
+      "description": "toggle fullscreen",
+      "group": "client"
+    },
+    {
+      "id": "client_8",
+      "scope": "client",
+      "mods": [
+        "Mod4"
+      ],
+      "key": "m",
+      "action": "client_maximize",
+      "description": "(un)maximize",
+      "group": "client"
+    },
+    {
+      "id": "client_7",
+      "scope": "client",
+      "mods": [
+        "Mod4"
+      ],
+      "key": "n",
+      "action": "client_minimize",
+      "description": "minimize",
+      "group": "client"
+    },
+    {
+      "id": "client_5",
+      "scope": "client",
+      "mods": [
+        "Mod4"
+      ],
+      "key": "o",
+      "action": "client_screen",
+      "description": "move to screen",
+      "group": "client"
+    },
+    {
+      "id": "client_2",
+      "scope": "client",
+      "mods": [
+        "Mod4",
+        "Shift"
+      ],
+      "key": "c",
+      "action": "client_close",
+      "description": "close",
+      "group": "client"
+    },
+    {
+      "id": "client_10",
+      "scope": "client",
+      "mods": [
+        "Mod4",
+        "Shift"
+      ],
+      "key": "m",
+      "action": "client_maximize_horizontal",
+      "description": "(un)maximize horizontally",
+      "group": "client"
+    },
+    {
+      "id": "client_6",
+      "scope": "client",
+      "mods": [
+        "Mod4"
+      ],
+      "key": "t",
+      "action": "client_ontop",
+      "description": "toggle keep on top",
+      "group": "client"
+    },
+    {
+      "id": "global_28",
+      "scope": "global",
+      "mods": [
+        "Mod4",
+        "Control"
+      ],
+      "key": "r",
+      "action": "awesome_restart",
+      "description": "reload awesome",
+      "group": "awesome"
+    },
+    {
+      "id": "global_29",
+      "scope": "global",
+      "mods": [
+        "Mod4",
+        "Shift"
+      ],
+      "key": "q",
+      "action": "awesome_quit",
+      "description": "quit awesome",
+      "group": "awesome"
+    },
+    {
+      "id": "global_16",
+      "scope": "global",
+      "mods": [
+        "Mod4"
+      ],
+      "key": "w",
+      "action": "main_menu",
+      "description": "show main menu",
+      "group": "awesome"
+    },
+    {
+      "id": "global_40",
+      "scope": "global",
+      "mods": [
+        "Mod4"
+      ],
+      "key": "x",
+      "action": "lua_prompt",
+      "description": "lua execute prompt",
+      "group": "awesome"
+    },
+    {
+      "id": "global_2",
+      "scope": "global",
+      "mods": [],
+      "key": "Print",
+      "action": "screenshot",
+      "description": "take screenshot",
+      "group": "awesome"
+    },
+    {
+      "id": "global_38",
+      "scope": "global",
+      "mods": [
+        "Mod4",
+        "Control"
+      ],
+      "key": "n",
+      "action": "restore_minimized",
+      "description": "restore minimized",
+      "group": "client"
+    },
+    {
+      "id": "global_14",
+      "scope": "global",
+      "mods": [
+        "Mod4"
+      ],
+      "key": "j",
+      "action": "focus_next",
+      "description": "focus next by index",
+      "group": "client"
+    },
+    {
+      "id": "global_15",
+      "scope": "global",
+      "mods": [
+        "Mod4"
+      ],
+      "key": "k",
+      "action": "focus_prev",
+      "description": "focus previous by index",
+      "group": "client"
+    },
+    {
+      "id": "global_17",
+      "scope": "global",
+      "mods": [
+        "Mod4",
+        "Shift"
+      ],
+      "key": "j",
+      "action": "swap_next",
+      "description": "swap with next client by index",
+      "group": "client"
+    },
+    {
+      "id": "global_18",
+      "scope": "global",
+      "mods": [
+        "Mod4",
+        "Shift"
+      ],
+      "key": "k",
+      "action": "swap_prev",
+      "description": "swap with previous client by index",
+      "group": "client"
+    },
+    {
+      "id": "global_22",
+      "scope": "global",
+      "mods": [
+        "Mod4"
+      ],
+      "key": "Tab",
+      "action": "history_previous",
+      "description": "go back",
+      "group": "client"
+    },
+    {
+      "id": "global_21",
+      "scope": "global",
+      "mods": [
+        "Mod4"
+      ],
+      "key": "u",
+      "action": "urgent_jump",
+      "description": "jump to urgent client",
+      "group": "client"
+    },
+    {
+      "id": "global_1",
+      "scope": "global",
+      "mods": [],
+      "key": "F1",
+      "action": "show_help",
+      "description": "show help",
+      "group": "custom"
+    },
+    {
+      "id": "global_6",
+      "scope": "global",
+      "mods": [],
+      "key": "F10",
+      "action": "volume_down",
+      "description": "volume down",
+      "group": "custom",
+      "tag": 1
+    },
+    {
+      "id": "global_5",
+      "scope": "global",
+      "mods": [],
+      "key": "F11",
+      "action": "volume_up",
+      "description": "volume up",
+      "group": "custom",
+      "tag": 1
+    },
+    {
+      "id": "global_7",
+      "scope": "global",
+      "mods": [],
+      "key": "F9",
+      "action": "volume_mute",
+      "description": "toggle mute",
+      "group": "custom",
+      "tag": 1
+    },
+    {
+      "id": "global_1",
+      "scope": "global",
+      "mods": [
+        "Mod4"
+      ],
+      "key": "F12",
+      "action": "screenshot",
+      "description": "take screenshot",
+      "group": "custom",
+      "tag": 1
+    },
+    {
+      "id": "global_3",
+      "scope": "global",
+      "mods": [
+        "Mod4"
+      ],
+      "key": "F6",
+      "action": "brightness_down",
+      "description": "decrease brightness",
+      "group": "custom",
+      "tag": 1
+    },
+    {
+      "id": "global_4",
+      "scope": "global",
+      "mods": [
+        "Mod4"
+      ],
+      "key": "F8",
+      "action": "brightness_up",
+      "description": "increase brightness",
+      "group": "custom",
+      "tag": 1
+    },
+    {
+      "id": "global_1",
+      "scope": "global",
+      "mods": [
+        "Mod4",
+        "Shift",
+        "Control"
+      ],
+      "key": "j",
+      "action": "fcitx5_toggle",
+      "description": "Toggle Japanese Keyboard",
+      "group": "custom",
+      "tag": 1
+    },
+    {
+      "id": "global_9",
+      "scope": "global",
+      "mods": [],
+      "key": "XF86AudioLowerVolume",
+      "action": "volume_down",
+      "description": "volume down",
+      "group": "custom"
+    },
+    {
+      "id": "global_10",
+      "scope": "global",
+      "mods": [],
+      "key": "XF86AudioMute",
+      "action": "volume_mute",
+      "description": "toggle mute",
+      "group": "custom"
+    },
+    {
+      "id": "global_8",
+      "scope": "global",
+      "mods": [],
+      "key": "XF86AudioRaiseVolume",
+      "action": "volume_up",
+      "description": "volume up",
+      "group": "custom"
+    },
+    {
+      "id": "global_24",
+      "scope": "global",
+      "mods": [
+        "Mod4"
+      ],
+      "key": "d",
+      "action": "rofi",
+      "description": "Rofi uygulama başlatıcıyı aç",
+      "group": "launcher"
+    },
+    {
+      "id": "global_26",
+      "scope": "global",
+      "mods": [
+        "Mod4"
+      ],
+      "key": "e",
+      "action": "thunar",
+      "description": "open Thunar (GUI)",
+      "group": "launcher"
+    },
+    {
+      "id": "global_41",
+      "scope": "global",
+      "mods": [
+        "Mod4"
+      ],
+      "key": "p",
+      "action": "menubar",
+      "description": "show the menubar",
+      "group": "launcher"
+    },
+    {
+      "id": "global_39",
+      "scope": "global",
+      "mods": [
+        "Mod4"
+      ],
+      "key": "r",
+      "action": "run_prompt",
+      "description": "run prompt",
+      "group": "launcher"
+    },
+    {
+      "id": "global_23",
+      "scope": "global",
+      "mods": [
+        "Mod4"
+      ],
+      "key": "Return",
+      "action": "terminal",
+      "description": "open a terminal",
+      "group": "launcher"
+    },
+    {
+      "id": "global_25",
+      "scope": "global",
+      "mods": [
+        "Mod4",
+        "Shift"
+      ],
+      "key": "d",
+      "action": "sc_rofi",
+      "description": "SC-Rofi kontrol merkezini aç",
+      "group": "launcher"
+    },
+    {
+      "id": "global_27",
+      "scope": "global",
+      "mods": [
+        "Mod4",
+        "Shift"
+      ],
+      "key": "e",
+      "action": "yazi",
+      "description": "open Yazi (Terminal)",
+      "group": "launcher"
+    },
+    {
+      "id": "global_34",
+      "scope": "global",
+      "mods": [
+        "Mod4",
+        "Control"
+      ],
+      "key": "h",
+      "action": "column_count_inc",
+      "description": "increase the number of columns",
+      "group": "layout"
+    },
+    {
+      "id": "global_35",
+      "scope": "global",
+      "mods": [
+        "Mod4",
+        "Control"
+      ],
+      "key": "l",
+      "action": "column_count_dec",
+      "description": "decrease the number of columns",
+      "group": "layout"
+    },
+    {
+      "id": "global_31",
+      "scope": "global",
+      "mods": [
+        "Mod4"
+      ],
+      "key": "h",
+      "action": "master_width_dec",
+      "description": "decrease master width factor",
+      "group": "layout"
+    },
+    {
+      "id": "global_30",
+      "scope": "global",
+      "mods": [
+        "Mod4"
+      ],
+      "key": "l",
+      "action": "master_width_inc",
+      "description": "increase master width factor",
+      "group": "layout"
+    },
+    {
+      "id": "global_32",
+      "scope": "global",
+      "mods": [
+        "Mod4",
+        "Shift"
+      ],
+      "key": "h",
+      "action": "master_count_inc",
+      "description": "increase the number of master clients",
+      "group": "layout"
+    },
+    {
+      "id": "global_33",
+      "scope": "global",
+      "mods": [
+        "Mod4",
+        "Shift"
+      ],
+      "key": "l",
+      "action": "master_count_dec",
+      "description": "decrease the number of master clients",
+      "group": "layout"
+    },
+    {
+      "id": "global_37",
+      "scope": "global",
+      "mods": [
+        "Mod4",
+        "Shift"
+      ],
+      "key": "space",
+      "action": "layout_prev",
+      "description": "select previous",
+      "group": "layout"
+    },
+    {
+      "id": "global_36",
+      "scope": "global",
+      "mods": [
+        "Mod4"
+      ],
+      "key": "space",
+      "action": "layout_next",
+      "description": "select next",
+      "group": "layout"
+    },
+    {
+      "id": "global_19",
+      "scope": "global",
+      "mods": [
+        "Mod4",
+        "Control"
+      ],
+      "key": "j",
+      "action": "screen_next",
+      "description": "focus the next screen",
+      "group": "screen"
+    },
+    {
+      "id": "global_20",
+      "scope": "global",
+      "mods": [
+        "Mod4",
+        "Control"
+      ],
+      "key": "k",
+      "action": "screen_prev",
+      "description": "focus the previous screen",
+      "group": "screen"
+    },
+    {
+      "id": "global_42",
+      "scope": "global",
+      "mods": [
+        "Mod4"
+      ],
+      "key": "#10",
+      "action": "tag_view",
+      "description": "view tag #1",
+      "group": "tag",
+      "tag": 1,
+      "display_key": "1"
+    },
+    {
+      "id": "global_46",
+      "scope": "global",
+      "mods": [
+        "Mod4"
+      ],
+      "key": "#11",
+      "action": "tag_view",
+      "description": "view tag #2",
+      "group": "tag",
+      "tag": 2,
+      "display_key": "2"
+    },
+    {
+      "id": "global_50",
+      "scope": "global",
+      "mods": [
+        "Mod4"
+      ],
+      "key": "#12",
+      "action": "tag_view",
+      "description": "view tag #3",
+      "group": "tag",
+      "tag": 3,
+      "display_key": "3"
+    },
+    {
+      "id": "global_54",
+      "scope": "global",
+      "mods": [
+        "Mod4"
+      ],
+      "key": "#13",
+      "action": "tag_view",
+      "description": "view tag #4",
+      "group": "tag",
+      "tag": 4,
+      "display_key": "4"
+    },
+    {
+      "id": "global_58",
+      "scope": "global",
+      "mods": [
+        "Mod4"
+      ],
+      "key": "#14",
+      "action": "tag_view",
+      "description": "view tag #5",
+      "group": "tag",
+      "tag": 5,
+      "display_key": "5"
+    },
+    {
+      "id": "global_62",
+      "scope": "global",
+      "mods": [
+        "Mod4"
+      ],
+      "key": "#15",
+      "action": "tag_view",
+      "description": "view tag #6",
+      "group": "tag",
+      "tag": 6,
+      "display_key": "6"
+    },
+    {
+      "id": "global_66",
+      "scope": "global",
+      "mods": [
+        "Mod4"
+      ],
+      "key": "#16",
+      "action": "tag_view",
+      "description": "view tag #7",
+      "group": "tag",
+      "tag": 7,
+      "display_key": "7"
+    },
+    {
+      "id": "global_70",
+      "scope": "global",
+      "mods": [
+        "Mod4"
+      ],
+      "key": "#17",
+      "action": "tag_view",
+      "description": "view tag #8",
+      "group": "tag",
+      "tag": 8,
+      "display_key": "8"
+    },
+    {
+      "id": "global_74",
+      "scope": "global",
+      "mods": [
+        "Mod4"
+      ],
+      "key": "#18",
+      "action": "tag_view",
+      "description": "view tag #9",
+      "group": "tag",
+      "tag": 9,
+      "display_key": "9"
+    },
+    {
+      "id": "global_43",
+      "scope": "global",
+      "mods": [
+        "Mod4",
+        "Control"
+      ],
+      "key": "#10",
+      "action": "tag_toggle",
+      "description": "toggle tag #1",
+      "group": "tag",
+      "tag": 1,
+      "display_key": "1"
+    },
+    {
+      "id": "global_47",
+      "scope": "global",
+      "mods": [
+        "Mod4",
+        "Control"
+      ],
+      "key": "#11",
+      "action": "tag_toggle",
+      "description": "toggle tag #2",
+      "group": "tag",
+      "tag": 2,
+      "display_key": "2"
+    },
+    {
+      "id": "global_51",
+      "scope": "global",
+      "mods": [
+        "Mod4",
+        "Control"
+      ],
+      "key": "#12",
+      "action": "tag_toggle",
+      "description": "toggle tag #3",
+      "group": "tag",
+      "tag": 3,
+      "display_key": "3"
+    },
+    {
+      "id": "global_55",
+      "scope": "global",
+      "mods": [
+        "Mod4",
+        "Control"
+      ],
+      "key": "#13",
+      "action": "tag_toggle",
+      "description": "toggle tag #4",
+      "group": "tag",
+      "tag": 4,
+      "display_key": "4"
+    },
+    {
+      "id": "global_59",
+      "scope": "global",
+      "mods": [
+        "Mod4",
+        "Control"
+      ],
+      "key": "#14",
+      "action": "tag_toggle",
+      "description": "toggle tag #5",
+      "group": "tag",
+      "tag": 5,
+      "display_key": "5"
+    },
+    {
+      "id": "global_63",
+      "scope": "global",
+      "mods": [
+        "Mod4",
+        "Control"
+      ],
+      "key": "#15",
+      "action": "tag_toggle",
+      "description": "toggle tag #6",
+      "group": "tag",
+      "tag": 6,
+      "display_key": "6"
+    },
+    {
+      "id": "global_67",
+      "scope": "global",
+      "mods": [
+        "Mod4",
+        "Control"
+      ],
+      "key": "#16",
+      "action": "tag_toggle",
+      "description": "toggle tag #7",
+      "group": "tag",
+      "tag": 7,
+      "display_key": "7"
+    },
+    {
+      "id": "global_71",
+      "scope": "global",
+      "mods": [
+        "Mod4",
+        "Control"
+      ],
+      "key": "#17",
+      "action": "tag_toggle",
+      "description": "toggle tag #8",
+      "group": "tag",
+      "tag": 8,
+      "display_key": "8"
+    },
+    {
+      "id": "global_75",
+      "scope": "global",
+      "mods": [
+        "Mod4",
+        "Control"
+      ],
+      "key": "#18",
+      "action": "tag_toggle",
+      "description": "toggle tag #9",
+      "group": "tag",
+      "tag": 9,
+      "display_key": "9"
+    },
+    {
+      "id": "global_45",
+      "scope": "global",
+      "mods": [
+        "Mod4",
+        "Control",
+        "Shift"
+      ],
+      "key": "#10",
+      "action": "tag_toggle_client",
+      "description": "toggle focused client on tag #1",
+      "group": "tag",
+      "tag": 1,
+      "display_key": "1"
+    },
+    {
+      "id": "global_49",
+      "scope": "global",
+      "mods": [
+        "Mod4",
+        "Control",
+        "Shift"
+      ],
+      "key": "#11",
+      "action": "tag_toggle_client",
+      "description": "toggle focused client on tag #2",
+      "group": "tag",
+      "tag": 2,
+      "display_key": "2"
+    },
+    {
+      "id": "global_53",
+      "scope": "global",
+      "mods": [
+        "Mod4",
+        "Control",
+        "Shift"
+      ],
+      "key": "#12",
+      "action": "tag_toggle_client",
+      "description": "toggle focused client on tag #3",
+      "group": "tag",
+      "tag": 3,
+      "display_key": "3"
+    },
+    {
+      "id": "global_57",
+      "scope": "global",
+      "mods": [
+        "Mod4",
+        "Control",
+        "Shift"
+      ],
+      "key": "#13",
+      "action": "tag_toggle_client",
+      "description": "toggle focused client on tag #4",
+      "group": "tag",
+      "tag": 4,
+      "display_key": "4"
+    },
+    {
+      "id": "global_61",
+      "scope": "global",
+      "mods": [
+        "Mod4",
+        "Control",
+        "Shift"
+      ],
+      "key": "#14",
+      "action": "tag_toggle_client",
+      "description": "toggle focused client on tag #5",
+      "group": "tag",
+      "tag": 5,
+      "display_key": "5"
+    },
+    {
+      "id": "global_65",
+      "scope": "global",
+      "mods": [
+        "Mod4",
+        "Control",
+        "Shift"
+      ],
+      "key": "#15",
+      "action": "tag_toggle_client",
+      "description": "toggle focused client on tag #6",
+      "group": "tag",
+      "tag": 6,
+      "display_key": "6"
+    },
+    {
+      "id": "global_69",
+      "scope": "global",
+      "mods": [
+        "Mod4",
+        "Control",
+        "Shift"
+      ],
+      "key": "#16",
+      "action": "tag_toggle_client",
+      "description": "toggle focused client on tag #7",
+      "group": "tag",
+      "tag": 7,
+      "display_key": "7"
+    },
+    {
+      "id": "global_73",
+      "scope": "global",
+      "mods": [
+        "Mod4",
+        "Control",
+        "Shift"
+      ],
+      "key": "#17",
+      "action": "tag_toggle_client",
+      "description": "toggle focused client on tag #8",
+      "group": "tag",
+      "tag": 8,
+      "display_key": "8"
+    },
+    {
+      "id": "global_77",
+      "scope": "global",
+      "mods": [
+        "Mod4",
+        "Control",
+        "Shift"
+      ],
+      "key": "#18",
+      "action": "tag_toggle_client",
+      "description": "toggle focused client on tag #9",
+      "group": "tag",
+      "tag": 9,
+      "display_key": "9"
+    },
+    {
+      "id": "global_13",
+      "scope": "global",
+      "mods": [
+        "Mod4"
+      ],
+      "key": "Escape",
+      "action": "tag_history",
+      "description": "go back",
+      "group": "tag"
+    },
+    {
+      "id": "global_11",
+      "scope": "global",
+      "mods": [
+        "Mod4"
+      ],
+      "key": "Left",
+      "action": "tag_prev",
+      "description": "view previous",
+      "group": "tag"
+    },
+    {
+      "id": "global_12",
+      "scope": "global",
+      "mods": [
+        "Mod4"
+      ],
+      "key": "Right",
+      "action": "tag_next",
+      "description": "view next",
+      "group": "tag"
+    },
+    {
+      "id": "global_44",
+      "scope": "global",
+      "mods": [
+        "Mod4",
+        "Shift"
+      ],
+      "key": "#10",
+      "action": "tag_move",
+      "description": "move focused client to tag #1",
+      "group": "tag",
+      "tag": 1,
+      "display_key": "1"
+    },
+    {
+      "id": "global_48",
+      "scope": "global",
+      "mods": [
+        "Mod4",
+        "Shift"
+      ],
+      "key": "#11",
+      "action": "tag_move",
+      "description": "move focused client to tag #2",
+      "group": "tag",
+      "tag": 2,
+      "display_key": "2"
+    },
+    {
+      "id": "global_52",
+      "scope": "global",
+      "mods": [
+        "Mod4",
+        "Shift"
+      ],
+      "key": "#12",
+      "action": "tag_move",
+      "description": "move focused client to tag #3",
+      "group": "tag",
+      "tag": 3,
+      "display_key": "3"
+    },
+    {
+      "id": "global_56",
+      "scope": "global",
+      "mods": [
+        "Mod4",
+        "Shift"
+      ],
+      "key": "#13",
+      "action": "tag_move",
+      "description": "move focused client to tag #4",
+      "group": "tag",
+      "tag": 4,
+      "display_key": "4"
+    },
+    {
+      "id": "global_60",
+      "scope": "global",
+      "mods": [
+        "Mod4",
+        "Shift"
+      ],
+      "key": "#14",
+      "action": "tag_move",
+      "description": "move focused client to tag #5",
+      "group": "tag",
+      "tag": 5,
+      "display_key": "5"
+    },
+    {
+      "id": "global_64",
+      "scope": "global",
+      "mods": [
+        "Mod4",
+        "Shift"
+      ],
+      "key": "#15",
+      "action": "tag_move",
+      "description": "move focused client to tag #6",
+      "group": "tag",
+      "tag": 6,
+      "display_key": "6"
+    },
+    {
+      "id": "global_68",
+      "scope": "global",
+      "mods": [
+        "Mod4",
+        "Shift"
+      ],
+      "key": "#16",
+      "action": "tag_move",
+      "description": "move focused client to tag #7",
+      "group": "tag",
+      "tag": 7,
+      "display_key": "7"
+    },
+    {
+      "id": "global_72",
+      "scope": "global",
+      "mods": [
+        "Mod4",
+        "Shift"
+      ],
+      "key": "#17",
+      "action": "tag_move",
+      "description": "move focused client to tag #8",
+      "group": "tag",
+      "tag": 8,
+      "display_key": "8"
+    },
+    {
+      "id": "global_76",
+      "scope": "global",
+      "mods": [
+        "Mod4",
+        "Shift"
+      ],
+      "key": "#18",
+      "action": "tag_move",
+      "description": "move focused client to tag #9",
+      "group": "tag",
+      "tag": 9,
+      "display_key": "9"
+    }
+  ]
+}
